@@ -1,0 +1,14 @@
+[package]
+name = "ratatui_demo"
+version = "0.1.0"
+edition = "2024"
+
+authors = ["Shayne Fletcher"]
+description = "Async Ratatui demo with clap integration"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+crossterm = { version = "0.28", features = ["event-stream"] }
+futures-util = "0.3"
+ratatui = "0.26"
+tokio = { version = "1.36", features = ["macros", "rt-multi-thread", "time", "sync"] }
